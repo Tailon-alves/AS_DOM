@@ -1,0 +1,21 @@
+
+.task {
+    padding: 12px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.alta { background: #e63946 !important; }
+.media { background: #f1c40f !important; }
+.baixa { background: #2ecc71 !important; }
+
+.btn {
+    cursor: pointer;
+}
+body{
+    background-color:  #f0f2f5;
+}
